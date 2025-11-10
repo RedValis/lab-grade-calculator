@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lab-grade-calculator/static/css/main.c9a15efe.css",
+    "main.js": "/lab-grade-calculator/static/js/main.f01a6d71.js",
+    "static/js/453.340dbe35.chunk.js": "/lab-grade-calculator/static/js/453.340dbe35.chunk.js",
+    "index.html": "/lab-grade-calculator/index.html",
+    "main.c9a15efe.css.map": "/lab-grade-calculator/static/css/main.c9a15efe.css.map",
+    "main.f01a6d71.js.map": "/lab-grade-calculator/static/js/main.f01a6d71.js.map",
+    "453.340dbe35.chunk.js.map": "/lab-grade-calculator/static/js/453.340dbe35.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c9a15efe.css",
+    "static/js/main.f01a6d71.js"
+  ]
+}
